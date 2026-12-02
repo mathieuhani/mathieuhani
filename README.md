@@ -10,7 +10,7 @@
 
 <!-- Animated Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00bbf9,50:00f5d4,100:7209b7&height=150&section=header&text=Welcome%20to%20Mathieu's%20Lab&fontSize=38&fontAlignY=35&desc=⚙️%20C%2B%2B%20%7C%20Reverse%20Engineering%20%7C%20Game%20Hacking%20%7C%20Software%20Cracking%20⚙️&descSize=17&animation=twinkling" alt="header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00bbf9,50:00f5d4,100:7209b7&height=150&section=header&text=Welcome%20to%20Mathieu's%20Hub&fontSize=38&fontAlignY=35&desc=⚙️%20C%2B%2B%20%7C%20Reverse%20Engineering%20%7C%20Game%20Hacking%20%7C%20Software%20Cracking%20⚙️&descSize=17" alt="header"/>
 </p>
 
 <!-- Focus & Sole Contact -->
@@ -28,25 +28,14 @@
 </p>
 
 <!-- About & Core Profile -->
-<table align="center" width="100%">
-<tr>
-<td align="center" width="140">
-  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExczdqamdrNzM3d3FiMjViNWZyOXFpMWl0bmJxMTlxcmQzZno5M2FuNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/jp2KXzsPtoKFG/giphy.gif" width="90" height="90" alt="hacker">
-</td>
-<td>
-  <ul>
-    <li>🎓 <b>Background:</b> Computer Engineering student focused on software internals &amp; binaries</li>
-    <li>💻 <b>Main Language:</b> C++ (low-level programming, memory manipulation, native tools)</li>
-    <li>🔍 <b>Core Specialties:</b> Reverse Engineering, PC Game Hacking, Software Cracking</li>
-    <li>📱 <b>Mobile &amp; Scripting:</b> Android Reverse Engineering (Smali / APK) &amp; Lua</li>
-    <li>📡 <b>Contact:</b> <a href="https://t.me/MATHIEU_1_1">Telegram (@MATHIEU_1_1)</a></li>
-  </ul>
-</td>
-<td align="center" width="140">
-  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="90" height="90" alt="coding">
-</td>
-</tr>
-</table>
+<div align="center">
+
+- 💻 **Main Language:** C++ (low-level programming, memory manipulation, native tools)
+- 🔍 **Core Specialties:** Reverse Engineering, PC Game Hacking, Software Cracking
+- 📱 **Mobile:** Android Reverse Engineering (Smali / APK) & Mobile Game Hacking
+- 📡 **Contact:** [Telegram (@MATHIEU_1_1)](https://t.me/MATHIEU_1_1)
+
+</div>
 
 <!-- Technical Skills & Experience -->
 <h3 align="center">⚙️ Technical Skills &amp; Experience</h3>
@@ -104,14 +93,6 @@
   <a href="https://t.me/MATHIEU_1_1">
     <img src="https://img.shields.io/badge/Message%20Me%20on%20Telegram-@MATHIEU__1__1-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
   </a>
-</p>
-
-<p align="center">
-  <i>Understanding software beyond the surface.</i>
-</p>
-
-<p align="center">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="55" alt="waving" />
 </p>
 
 <!-- Bottom Wave Divider -->
