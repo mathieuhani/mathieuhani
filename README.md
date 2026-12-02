@@ -29,12 +29,10 @@
 
 <!-- About & Core Profile -->
 <div align="center">
-
-- 💻 **Main Language:** C++ (low-level programming, memory manipulation, native tools)
-- 🔍 **Core Specialties:** Reverse Engineering, PC Game Hacking, Software Cracking
-- 📱 **Mobile:** Android Reverse Engineering (Smali / APK) & Mobile Game Hacking
-- 📡 **Contact:** [Telegram (@MATHIEU_1_1)](https://t.me/MATHIEU_1_1)
-
+  <p>💻 <b>Main Language:</b> C++ (low-level programming, memory manipulation, native tools)</p>
+  <p>🔍 <b>Core Specialties:</b> Reverse Engineering, PC Game Hacking, Software Cracking</p>
+  <p>📱 <b>Mobile:</b> Android Reverse Engineering (Smali / APK) &amp; Mobile Game Hacking</p>
+  <p>📡 <b>Contact:</b> <a href="https://t.me/MATHIEU_1_1">Telegram (@MATHIEU_1_1)</a></p>
 </div>
 
 <!-- Technical Skills & Experience -->
