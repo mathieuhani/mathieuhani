@@ -5,7 +5,7 @@
 
 <!-- Animated Welcome Typing Text -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&pause=900&color=00F5D4&background=FFFFFF00&center=true&vCenter=true&width=760&lines=Hey%2C+I'm+Mathieu+%F0%9F%91%8B;C%2B%2B+Developer+%7C+Reverse+Engineer;PC+%26+Android+Game+Hacking+%F0%9F%8E%AE;   Software+Cracking+%26+Low-Level+Internals+%F0%9F%94%A7" alt="Mathieu Typing"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=900&color=00F5D4&background=FFFFFF00&center=true&vCenter=true&width=860&lines=Hey%2C+I'm+Mathieu+%F0%9F%91%8B;C%2B%2B+Developer+%7C+Reverse+Engineer;PC+%26+Android+Game+Hacking+%F0%9F%8E%AE;+++Software+Cracking+%26+Low-Level+Internals+%F0%9F%94%A7" alt="Mathieu Typing"/>
 </p>
 
 <!-- Animated Banner -->
